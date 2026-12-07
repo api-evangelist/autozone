@@ -90,25 +90,25 @@ Postman and Open Collection request collections.
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Autozone Domain Security](https://apis.io/security/autozone/autozone-domain-security/)
+- [AutoZone Domain Security](https://apis.io/security/autozone/autozone-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Autozone Plans Pricing](https://apis.io/plans/autozone/autozone-plans-pricing/)
+- [AutoZone Plans Pricing](https://apis.io/plans/autozone/autozone-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Autozone Rate Limits](https://apis.io/rate-limits/autozone/autozone-rate-limits/)
+- [AutoZone Rate Limits](https://apis.io/rate-limits/autozone/autozone-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Autozone Finops](https://apis.io/finops/autozone/autozone-finops/)
+- [AutoZone Finops](https://apis.io/finops/autozone/autozone-finops/)
 
 ## Where to find this API
 
@@ -119,7 +119,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 8.3** — minimal · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 8.3** — minimal · rubric 0.25.0 · scored 2026-10-23
 
 | Facet | Score |
 |---|---|
@@ -153,6 +153,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
 
 **Regulatory alignment 5.9** — Horizontal (data, software, accessibility, platform)
 
